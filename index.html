@@ -1,1 +1,83 @@
-<!DOCTYPE html> <html lang="id"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>MINITOTO</title> <style> /* ========================= RESET ========================== */ * { box-sizing: border-box; margin: 0; padding: 0; } html, body { width: 100%; min-height: 100%; background: #000; } body { overflow-x: hidden; } /* ========================= POSTER CONTAINER ========================== */ .poster-wrap { position: relative; width: min(100%, 1500px); margin: 0 auto; line-height: 0; } .poster { display: block; width: 100%; height: auto; border: 0; } /* ========================= AREA TOMBOL TRANSPARAN ========================== */ .hotspot { position: absolute; display: block; cursor: pointer; background: transparent; text-decoration: none; -webkit-tap-highlight-color: transparent; } /* ========================= TOMBOL LOGIN Posisi berdasarkan poster 1500 x 1000 px ========================== */ .login { left: 28%; top: 71%; width: 21%; height: 4.2%; } /* ========================= TOMBOL DAFTAR ========================== */ .daftar { left: 49.2%; top: 71%; width: 21%; height: 4.2%; } /* ========================= HILANGKAN EFEK VISUAL Poster tetap terlihat asli ========================== */ .hotspot:hover, .hotspot:focus, .hotspot:active { background: transparent; outline: none; } /* ========================= MOBILE ========================== */ @media (max-width: 600px) { .poster-wrap { width: 100%; } } </style> </head> <body> <main class="poster-wrap"> <!-- ========================= POSTER UTAMA ========================== --> <img class="poster" src="poster.png" alt="MINITOTO" > <!-- ========================= TOMBOL LOGIN GANTI LINK DI SINI ========================== --> <a class="hotspot login" href="https://CONTOH-LINK-LOGIN.com" target="_blank" rel="noopener noreferrer" aria-label="Login" ></a> <!-- ========================= TOMBOL DAFTAR GANTI LINK DI SINI ========================== --> <a class="hotspot daftar" href="https://CONTOH-LINK-DAFTAR.com" target="_blank" rel="noopener noreferrer" aria-label="Daftar" ></a> </main> </body> </html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MINITOTO</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  background: url(minitoto.png) center center / cover no-repeat fixed;
+}
+
+
+  .poster-wrap {
+    position: relative;
+    width: min(100vw, 1500px);
+    margin: 0 auto;
+  }
+
+  .poster {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  /* Area klik mengikuti tombol yang sudah ada di poster.
+     Gambar/poster tidak diubah. */
+  .hotspot {
+    position: absolute;
+    display: block;
+    text-decoration: none;
+    cursor: pointer;
+    background: transparent;
+  }
+
+  /* Koordinat berdasarkan gambar asli 1500 x 1000 */
+  .login {
+    left: 28.0%;
+    top: 71.0%;
+    width: 21.0%;
+    height: 4.2%;
+  }
+
+  .daftar {
+    left: 49.2%;
+    top: 71.0%;
+    width: 21.0%;
+    height: 4.2%;
+  }
+
+  /* Hilangkan efek visual agar poster tetap persis sama */
+  .hotspot:hover,
+  .hotspot:focus {
+    background: transparent;
+    outline: none;
+  }
+</style>
+</head>
+<body>
+
+<div class="poster-wrap">
+  <img class="poster" src="poster.png" alt="MINITOTO">
+
+  <!-- Ganti URL di bawah sesuai link tujuan -->
+  <a class="hotspot login"
+     href="https://CONTOH-LINK-LOGIN.com"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Login"></a>
+
+  <a class="hotspot daftar"
+     href="https://CONTOH-LINK-DAFTAR.com"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Daftar"></a>
+</div>
+
+</body>
+</html>
